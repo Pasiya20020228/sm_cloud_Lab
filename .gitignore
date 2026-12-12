@@ -31,3 +31,23 @@ build/
 
 ### VS Code ###
 .vscode/
+
+.env
+*.log
+target/
+
+info-txt
+*.txt
+.env
+*.log
+target/
+
+info-txt
+.env
+*.log
+target/
+
+info-txt
+.env
+*.log
+target/
