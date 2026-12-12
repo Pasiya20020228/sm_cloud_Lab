@@ -33,6 +33,13 @@ jobs:
       - name: Maven Build & Test
         run: mvn -B clean verify
 
+      # SonarCloud සඳහා Java 21 (Maven Build එක Java 17 වලින් තියෙන්න ඕන)
+      - name: Set up JDK 21 for Sonar
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '21'
+
       # 2. SonarCloud SAST
       - name: SonarCloud Scan
         env:
