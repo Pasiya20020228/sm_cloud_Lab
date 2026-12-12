@@ -17,8 +17,6 @@
 		    <java.version>17</java.version>
     		<!-- Override Tomcat to fix CRITICAL CVEs -->
     		<tomcat.version>10.1.55</tomcat.version>
-    		<!-- Override Spring Framework to fix CRITICAL CVEs -->
-    		<spring-framework.version>7.0.9</spring-framework.version>
 	</properties>
 	<dependencies>
 		<dependency>
